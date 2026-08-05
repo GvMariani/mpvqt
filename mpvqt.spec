@@ -41,6 +41,7 @@ Development headers and link library for building packages which use %{name}.
 %doc README.md
 %{_libdir}/libMpvQt.so.1{,.*}
 %{_libdir}/libMpvQt.so.3
+%{_libdir}/qt6/metatypes/qt6mpvqt_metatypes.json
  
 %files devel
 %{_includedir}/MpvQt/
